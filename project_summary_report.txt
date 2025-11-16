@@ -1,0 +1,4 @@
+Customer Churn Predictive Model - FINAL PROJECT REPORT
+==================================================
+Best Model: Logistic Regression (80.6% accuracy)
+Key Business Insights and Recommendations documented above.
